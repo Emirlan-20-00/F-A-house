@@ -1,0 +1,28 @@
+from sqlalchemy.orm import sessionmaker
+from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.engine import create_engine
+
+
+DB_URL = 'postgresql://postgres:adminadmin@localhost/house_app'
+
+engine = create_engine(DB_URL)
+sessionLocal = sessionmaker(bind=engine)
+
+Base = declarative_base()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
